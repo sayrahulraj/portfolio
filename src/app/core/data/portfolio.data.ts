@@ -74,7 +74,7 @@ export const ABOUT_TIMELINE: readonly TimelineEntry[] = [
         detail: 'Began my career as a Java Developer on Cardinal Health, building Spring Boot microservices and REST APIs from scratch as part of a cross-functional team, working closely with QA and business analysts on healthcare supply-chain applications.',
     },
     {
-        year: '2024',
+        year: '2022',
         title: 'Expanded Full Stack Expertise',
         detail: 'Joined the State Farm insurance project mid-way through its development, ramping up quickly to improve existing APIs, interact directly with the client on new requirements, and deliver across both Spring Boot backend services and Angular frontend components.',
     },
