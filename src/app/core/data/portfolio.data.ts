@@ -24,7 +24,7 @@ export const PROFILE = (() => {
 })();
 
 function calculateExperience(): string {
-  const joiningDate = new Date(2021, 1, 18);
+  const joiningDate = new Date(2021, 0, 18);
   const today = new Date();
 
   let totalMonths =
