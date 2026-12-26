@@ -265,6 +265,7 @@ export const EXPERIENCES: readonly ExperienceItem[] = [
                     'JPA/Hibernate',
                     'Maven',
                     'GitLab',
+                    'AWS',
                 ],
             },
             {
@@ -292,6 +293,7 @@ export const EXPERIENCES: readonly ExperienceItem[] = [
                     'Fortify',
                     'GitLab',
                     'Angular',
+                    'AWS',
                 ],
             },
         ],
