@@ -352,14 +352,14 @@ export const CERTIFICATIONS: readonly Certification[] = [
     organization: 'NPTEL',
     date: '2019-04-01',
     image: 'assets/images/nptel-java.png',
-    url: 'https://drive.google.com/file/d/1K3KySNqhcguPiHpAehZbSMHBB4LFlFHQ/view',
+    url: 'https://nptel.ac.in/noc/E_Certificate/NPTEL19CS07S52000024191000551',
   },
   {
     name: 'Database Management System',
     organization: 'NPTEL',
     date: '2026-08-03',
     image: 'assets/images/nptel-dbms.png',
-    url: 'https://drive.google.com/file/d/1rU0-5bosdjqBhSmgx2Ca2FzkQapj-VSW/view',
+    url: 'https://nptel.ac.in/noc/E_Certificate/NPTEL19CS46S11920041191000395',
   },
   {
      name: 'AWS Certified Cloud Practitioner',
